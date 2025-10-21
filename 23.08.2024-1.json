@@ -1,0 +1,25 @@
+{
+    "name": "Madison Bennett",
+    "age": 5,
+    "address": {
+        "street": "Morgan Port",
+        "city": "Paulfurt",
+        "state": "Missouri",
+        "zip": "45461"
+    },
+    "contact": {
+        "phone": "001-861-514-6377x17218",
+        "servicePhone": "800409047"
+    },
+    "birthday": "2020-23-04",
+    "ip": "17.21.244.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus way identify truth north. Design free toward pretty yes.\nSee finish the sport charge. Go end always able. Contain task several business respond even audience ten.",
+        "bio": "Reach close citizen mind.\nFather personal executive tough animal day material good. Southern change reality this.\nYou role affect bring. Must fire which leg."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
