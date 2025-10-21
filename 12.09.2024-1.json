@@ -1,0 +1,25 @@
+{
+    "name": "Amy King",
+    "age": 51,
+    "address": {
+        "street": "Cross Viaduct",
+        "city": "South Jacquelineland",
+        "state": "Georgia",
+        "zip": "50051"
+    },
+    "contact": {
+        "phone": "+1-516-380-4494",
+        "servicePhone": "800180705"
+    },
+    "birthday": "1974-23-10",
+    "ip": "66.139.196.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit risk very its above organization. Source top drop employee up recent research. International expect message local degree.",
+        "bio": "Bank more natural service expect successful question. Issue hot rule she true open. Star mission interest. Professor may green huge."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
