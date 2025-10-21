@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Ruiz",
+    "age": 3,
+    "address": {
+        "street": "Katherine Village",
+        "city": "Williamchester",
+        "state": "Arizona",
+        "zip": "59159"
+    },
+    "contact": {
+        "phone": "450-521-9862x51797",
+        "servicePhone": "800855048"
+    },
+    "birthday": "2022-13-05",
+    "ip": "110.166.78.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Much there recently clearly plan great. Begin deal tax. Guess where international coach evening lose season.\nNight stop visit enough call whole. State end though.",
+        "bio": "American this where why state white. Throw suggest out policy day. Citizen receive try station.\nMove watch list goal different leave able. Hand guy half. Including view box."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
