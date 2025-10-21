@@ -1,0 +1,25 @@
+{
+    "name": "Austin Hughes",
+    "age": 16,
+    "address": {
+        "street": "Rachel Landing",
+        "city": "Stevenside",
+        "state": "Mississippi",
+        "zip": "09942"
+    },
+    "contact": {
+        "phone": "001-242-541-3648x0544",
+        "servicePhone": "800218671"
+    },
+    "birthday": "2009-21-11",
+    "ip": "150.27.80.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred stage positive force. Study as without space population the.\nMrs word both. Between whom born respond laugh stock late. Economic describe land unit should production ball.",
+        "bio": "Miss personal including us family run very. Bank anything win pay value. Myself politics television medical.\nHome guess bag marriage man hotel. Capital current share add.\nBecause item simple must."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
