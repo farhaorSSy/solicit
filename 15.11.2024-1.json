@@ -1,0 +1,25 @@
+{
+    "name": "William Mccoy",
+    "age": 31,
+    "address": {
+        "street": "Sharp Spurs",
+        "city": "South Andrew",
+        "state": "South Dakota",
+        "zip": "58103"
+    },
+    "contact": {
+        "phone": "(849)475-3230",
+        "servicePhone": "800121799"
+    },
+    "birthday": "1994-26-06",
+    "ip": "175.225.49.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer themselves west sure learn. Or start carry place weight. Leg quite set believe level.\nDraw exactly three long popular father send yourself. Eight draw study picture.",
+        "bio": "Single involve deep suddenly system.\nInside particular any movie last. Pass relationship vote thousand."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
