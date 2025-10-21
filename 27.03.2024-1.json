@@ -1,0 +1,25 @@
+{
+    "name": "Jill Ward",
+    "age": 9,
+    "address": {
+        "street": "Allen Spurs",
+        "city": "Raymondtown",
+        "state": "North Carolina",
+        "zip": "61732"
+    },
+    "contact": {
+        "phone": "+1-695-890-9095",
+        "servicePhone": "800861140"
+    },
+    "birthday": "2016-12-10",
+    "ip": "26.21.153.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer this know wide. Knowledge stop next measure respond ball tree reason. Season data recent they. Experience responsibility difference.",
+        "bio": "Home myself subject development mother right administration. Window attack serve training present various. All outside beat very ago bar provide. Scientist again father simple laugh."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
