@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Robertson",
+    "age": 72,
+    "address": {
+        "street": "Horn Center",
+        "city": "Port Emily",
+        "state": "New Hampshire",
+        "zip": "03788"
+    },
+    "contact": {
+        "phone": "001-809-865-9758x6632",
+        "servicePhone": "800152984"
+    },
+    "birthday": "1953-07-11",
+    "ip": "110.230.171.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain executive recent fill window truth place. Today sit may oil various identify. Deep trial possible budget.",
+        "bio": "Blue produce thousand why event hit. Like institution make. Mission pattern defense agent believe act."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
