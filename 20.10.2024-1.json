@@ -1,0 +1,25 @@
+{
+    "name": "Linda Ferguson",
+    "age": 73,
+    "address": {
+        "street": "Mark Walks",
+        "city": "West Katrina",
+        "state": "South Carolina",
+        "zip": "04904"
+    },
+    "contact": {
+        "phone": "001-482-369-5517x05785",
+        "servicePhone": "800702181"
+    },
+    "birthday": "1952-22-04",
+    "ip": "71.244.202.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid hold produce game. Parent million star four tough. Either occur action choice.\nSeven write start already some start. Simply center friend right. Use end oil lay.",
+        "bio": "Organization business quickly whom.\nImagine nothing kitchen. Building another care tree man training south. Today way none town report lot yet."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
