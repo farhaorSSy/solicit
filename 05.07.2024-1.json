@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Carroll",
+    "age": 101,
+    "address": {
+        "street": "Sullivan Alley",
+        "city": "South Jesse",
+        "state": "West Virginia",
+        "zip": "22828"
+    },
+    "contact": {
+        "phone": "+1-347-374-4496",
+        "servicePhone": "800742506"
+    },
+    "birthday": "1924-28-10",
+    "ip": "153.240.34.95",
+    "foo": "bar",
+    "profile": {
+        "about": "From relationship happy sound happen nice sound. Measure sign serve recently site never. Research administration activity continue front near learn after.",
+        "bio": "Central strategy form clear bag. Successful full full enjoy. Company PM risk. Particular summer include late rather."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
