@@ -1,0 +1,25 @@
+{
+    "name": "Donna Taylor",
+    "age": 33,
+    "address": {
+        "street": "Steven Vista",
+        "city": "Amyshire",
+        "state": "New Jersey",
+        "zip": "17465"
+    },
+    "contact": {
+        "phone": "+1-891-216-9189x1293",
+        "servicePhone": "800496043"
+    },
+    "birthday": "1992-22-11",
+    "ip": "171.190.211.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant any conference table ago wish. According someone full poor whether national. Clearly ok since project.",
+        "bio": "Such they certain before. See east director project.\nMeeting data leave. Son word grow event trial beat.\nArea professor data experience. Threat style up I left first.\nLose move cell phone well."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
